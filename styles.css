@@ -1,0 +1,30 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #233143;
+  background: #f5f8fc;
+  line-height: 1.65;
+}
+
+body { margin: 0; }
+.site-header { background: #fff; border-bottom: 1px solid #dce5ef; }
+.container { width: min(100% - 2rem, 54rem); margin: 0 auto; }
+.header-content { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem; padding: 1rem 0; }
+.brand { color: #265b8a; font-size: 1.3rem; font-weight: 750; text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
+a { color: #185c97; overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid #ecae45; outline-offset: 3px; }
+main { padding: 2rem 0 3rem; }
+.panel { background: #fff; border: 1px solid #dce5ef; border-radius: 1rem; padding: clamp(1.25rem, 4vw, 2.5rem); }
+.panel + .panel { margin-top: 1.25rem; }
+h1, h2, h3 { color: #265b8a; line-height: 1.25; }
+h1 { margin-top: 0; font-size: clamp(2rem, 5vw, 2.75rem); }
+h2 { margin-top: 1.75rem; }
+.language-links { margin: 0 0 1.5rem; }
+.language-section + .language-section { border-top: 1px solid #dce5ef; margin-top: 2rem; padding-top: 1rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; }
+.card { display: block; padding: 1rem; border: 1px solid #dce5ef; border-radius: .75rem; text-decoration: none; }
+.card:hover { background: #f5f8fc; }
+.card strong { display: block; }
+.muted { color: #536477; }
+footer { border-top: 1px solid #dce5ef; padding: 1.25rem 0; color: #536477; font-size: .9rem; }
